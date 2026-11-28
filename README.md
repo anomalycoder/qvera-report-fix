@@ -9,7 +9,7 @@ An academic quality assurance, verification, and faculty governance platform for
 | Artifact | Status / URL |
 |---|---|
 | **Public GitHub Repository** | [`https://github.com/anomalycoder/qvera-report-fix`](https://github.com/anomalycoder/qvera-report-fix) |
-| **Live Faculty Console** | [`https://acadza-six.vercel.app`](https://acadza-six.vercel.app) (`/login` · `/dashboard`) |
+| **Live Faculty Console** | [`https://qvera-app.vercel.app`](https://qvera-app.vercel.app) (`/login` · `/dashboard`) |
 | **Walkthrough Video (3 min)** | Script ready in [`DEMO_SCRIPT.md`](DEMO_SCRIPT.md) |
 | **Benchmark Output** | [`results.json`](results.json) — **44 / 44 reports validated** (`0` schema or safety errors) |
 
